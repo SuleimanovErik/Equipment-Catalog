@@ -1,0 +1,156 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    color: #333;
+}
+
+
+/* Grid */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+/* Card */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color:black;
+    text-decoration: none;
+}
+
+
+
+/* Image */
+.card-image{
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 20px;
+}
+.card-image img {
+    height: 200px;
+    object-fit: cover;
+
+}
+
+/* Content */
+.card-content {
+    padding: 15px 18px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.card-content h3 {
+    display: flex;
+    justify-content: center;
+
+}
+
+.card-content p {
+    display: flex;
+    justify-content: center;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #666;
+}
+.card-content p.limit-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis; /* Добавляет ... */
+}
+
+
+
+.btn-add {
+    position: fixed;
+    left: 1%;
+    top: 86%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 24px auto;
+    padding: 14px 28px;
+
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+
+    color: #fff;
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    border-radius: 999px;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.35);
+    transition: all 0.25s ease;
+}
+.btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 35px rgba(79, 70, 229, 0.45);
+}
+
+.btn-add:active {
+    transform: translateY(0);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, 0.3);
+}
+.contain-pagination{
+    display: flex;
+    justify-content: center;
+}
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 30px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.page-btn {
+    min-width: 36px;
+    height: 36px;
+    padding: 0 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.85);
+    background: #fff;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.page-btn:hover {
+    color: #1677ff;
+    border-color: #1677ff;
+}
+
+.page-btn.active {
+    background-color: #1677ff;
+    border-color: #1677ff;
+    color: #fff;
+    font-weight: 500;
+    cursor: default;
+}

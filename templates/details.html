@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ device_item.title }}</title>
+    <link rel="stylesheet" href="{% static 'details.css' %}">
+</head>
+<body>
+
+<h1>{{ device_item.name }}</h1>
+<div class="image_contain">
+    <img class="image" src="{{ device_item.image.url }}">
+</div>
+<p>{{ device_item.text }}</p>
+<p><strong>Производитель:</strong> {{ device_item.brand }}</p>
+<p><strong>Категория:</strong> {{ device_item.category }}</p>
+<p><strong>Цена:</strong> {{ device_item.price }} сом</p>
+
+<p>{{ device_item.description }}</p>
+<a href="/devices">Назад</a>
+
+</body>
+</html>
